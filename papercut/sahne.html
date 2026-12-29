@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset=utf-8><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bowlby+One&display=swap"><style>*{margin:0}body{background:#000;overflow:hidden}</style><canvas></canvas><script src=motor.js></script><script src=marka.js></script><script>
+const parca=(txt,t,d)=>{const p=txt.split('|').map(x=>x.trim()),L=p.join('').length;let a=0,r='';p.forEach(x=>{if(t>=a)r=x;a+=x.length/L*(d-.2)});return r};// | altyazıyı böler
+function draw(T){const i=V.t.findIndex(x=>T<x[1]),k=i<0?V.t.length-1:i;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,H);sahne(T,parca(V.cap[k],T-V.t[k][0],V.t[k][1]-V.t[k][0]),k);son()}
+let V;const yukle=async(id,v)=>{V=v;await Promise.all(['100px "Archivo Black"','100px "Bowlby One"'].map(f=>document.fonts.load(f)));await new Promise((r,x)=>{const s=document.createElement('script');s.src=id+'.js';s.onload=r;s.onerror=x;document.body.append(s)});return TOPLAM};
+</script>
