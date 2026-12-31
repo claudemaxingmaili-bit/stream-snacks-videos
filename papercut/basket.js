@@ -14,3 +14,13 @@ const BK={PO:[12.5,44.4],
  bas:(T,l,y)=>{let r=y;for(const[t,v]of l)if(T>=t)r=v;return r},// [[an,değer]] basamakları
  karart(T,F){if(T>F){g.fillStyle='#0b0f24'+Math.round(cl((T-F)/.4)*160).toString(16).padStart(2,'0');g.fillRect(0,0,W,H)}},
  araf:(a,b,k)=>k.map((v,i)=>v)};
+// Top yardımcıları ve ortak sahne akışı (smart.js, lowe.js, dame.js örnek)
+Object.assign(BK,{sek:(p,T)=>{const q=an(p,T),c=Math.cos(q.yon),s=Math.sin(q.yon);return{p:[q.x+.75*s+.3*c,q.y-.75*c+.3*s,.35+Math.abs(Math.sin(T*7.5))*1.9],d:T*6}},
+ pas:(T,a,b,p,q,h=.5)=>({p:BK.uc(T,a,b,BK.hav(p,q,h)),d:T*9}),
+ sut:(T,a,i,p,h=2.6)=>T<i?{p:BK.uc(T,a,i,BK.hav(p,[12.5,44.4,5.1],h)),d:-T*8,iz:1}:{p:BK.uc(T,i,i+.4,BK.hav([12.5,44.4,5],[12.5,44.1,.35],0)),d:T*4},
+ // o: {S:[{s,P,top,K,dus}],FIN,K,tema,cosku(r,T),uzgun(p,T),kut:[[a,b,renkler]],et:[[ad,a,b]],tab(T,fin),say:[[a,b,fit]],gec:[[t,renk]],sok(T),vur:[t],isik(T),ust(T)}
+ oynat(T,cap,o){let i=0;while(o.S[i+1]&&T>=o.S[i+1].s)i++;const B=o.S[i],fin=T>o.FIN,ku=!fin&&o.kut.find(([a,b])=>T>a&&T<b),v=(o.vur||[]).find(t=>T>t&&T<t+.4);
+  const R=BK.dunya({B,T,k:kamYol(B.K,T),tema:o.tema,isik:o.isik?.(T),cosku:r=>o.cosku(r,T),uzgun:p=>o.uzgun(p,T),sars:v?(1-(T-v)/.4)*.13*Math.sin(T*60):0}),et=BK.et(R,o.K,T);if(!fin)o.et.forEach(e=>et(...e));
+  if(ku)konfeti(T-ku[0],ku[2],1);BK.karart(T,o.FIN);if(!fin)tabelaSnip(T,{sok:o.sok(T),gul:!!ku});tabela(o.tab(T,fin));if(!fin&&!ku)eller();
+  for(const[a,b,f]of o.say)if(T>a+.1&&T<b+.4)sayac(Math.round(f*cl((T-a)/(b-a))),540,520,Math.min(pop((T-a-.1)/.25),cl((b+.4-T)/.15)),'FT');o.ust?.(T);
+  if(!fin)altyazi(cap);else bitis(T-o.FIN,cap);for(const[t,r]of o.gec)gecis((T-t+.2)/.42,r);gecis((T-o.FIN+.1)/.5,'#ffce1f')}});
