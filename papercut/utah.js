@@ -1,0 +1,29 @@
+// Utah 34, Texas Tech 33 (Big 12 finali). 4 Aralık 2026, AT&T Stadium. ESPN 4Ç: 0:16 1st&goal TTU 6 Dampier→Pegan kısa sağ, A.Boyd kesti (0:13); 0:11 Dampier ortadan 1 yd, 0:09; 3rd&goal TTU 5 Dampier→W.Parker 5 yd TD, 0:03; 2 sayı denemesi tutmadı.
+// AP: Utah 19 sayı geriden geldi, yenilgisiz. Diğer yerleşimler ve formalar temsili.
+const TOPLAM=21.0,S1=4.2,A1=5.05,C1=5.65,G2=6.6,S2=7.15,ST2=8.05,G3=9.0,S3=10.75,A3=11.75,TD=12.35,FIN=14.6;
+const UT={hu:1,kask:'#f7f5ee',kaskSerit:'#c8102e',maske:'#c8102e',forma:'#c8102e',no:'#f7f5ee',noKenar:'#17171c',kolSerit:'#f7f5ee',pant:'#f7f5ee',seritPant:'#c8102e',corap:'#c8102e',ayak:'#f7f5ee',eldiven:'#f7f5ee',etk:'#c8102e',etkYazi:'#fff',etkAlt:'#17171c'};
+const TT={kask:'#17171c',kaskSerit:'#e0503f',maske:'#17171c',forma:'#f7f5ee',no:'#17171c',noKenar:'#e0503f',kolSerit:'#17171c',pant:'#17171c',seritPant:'#e0503f',corap:'#17171c',ayak:'#17171c',eldiven:'#17171c',etk:'#17171c',etkYazi:'#fff',etkAlt:'#e0503f'};
+taraftar([['#c8102e','#fff'],['#f7f5ee','#c8102e'],['#c8102e','#fff'],['#17171c','#fff'],['#c8102e','#17171c'],['#17171c','#e0503f'],['#f7f5ee','#17171c'],['#c8102e','#fff']]);
+const U=Math.PI/2,A=-U,c1='#7a4a30',c2='#94603f',c3='#efc49c',OL=[75,62,63,74,72],DL=[32,98,92,1],P1=[],P2=[],P3=[];
+const qb=(P,tk,no,ten,ad,y,s,a,b,hd,x1,bit)=>FB.ek(P)(tk,no,ten,{ad,yon:U,dur:'hazir',yol:[[0,26.67,y-5.4],[s,26.67,y-5.4],[s+.55,26.4,y-7.2],[a,x1,y-6.6],[b+.2,x1+.3,y-6.2]],poz:[[s+.05,a-.25,'tut',{bak:U}],[a-.28,a+.02,'kur',{bak:hd,gec:.1}],[a-.02,a+.4,'at',{bak:hd,gec:.08}],...(bit?[[b+.15,99,bit>0?'sevin':'kafa',{hop:7}]]:[])]});
+const oy=(P,L,s)=>L.forEach(([t,n,ten,ad,yol,poz=[],o={}])=>FB.ek(P)(t,n,ten,{ad,yon:t.hu?U:A,dur:'hazir',yol:[[0,...yol[0].slice(-2)],[s,...yol[0].slice(-2)],...yol.slice(1)],poz,...o}));
+const el=(T,a,ad)=>({h:ad,k:T>a-.28?'sag':'el'});
+const QD='DEVON DAMPIER',WP='WAYSHAWN PARKER';
+FB.hat(P1,UT,TT,OL,DL,104,S1,C1,{bit:0});qb(P1,UT,4,c1,QD,104,S1,A1,C1,[36,110],26.8,-1);
+oy(P1,[[UT,7,c3,'BRADEN PEGAN',[[39,103.2],[4.8,38.6,107.4],[C1,37.2,109.6],[6,37,110.2]],[[C1-.35,C1+.15,'kap',{bak:[27,98],gec:.12}],[C1+.3,99,'kafa',{bak:A}]]],[TT,27,c1,'A. BOYD',[[39.4,108.6],[4.8,39,110.4],[C1,35.6,109.8]],[[C1-.3,C1+.25,'uzan',{bak:[30,100],zip:.7}],[C1+.35,99,'sevin',{hop:7,bak:A}]]],
+ [UT,1,c1,,[[22.6,98.6],[C1,21,101]],[[C1+.3,99,'bel',{bak:A}]]],[UT,2,c2,,[[13,103.2],[C1,14,112]],[[C1+.3,99,'kafa',{bak:A}]]],[TT,14,c1,,[[13.4,109],[C1,14.6,113.6]],[[C1+.2,99,'sevin',{hop:8,bak:A}]]],[TT,3,c2,,[[25,110],[C1,28,111.6]],[[C1+.2,99,'sevin',{hop:7,bak:A}]]],[TT,7,c1,,[[31,110.6],[C1,32.4,112.6]],[[C1+.25,99,'sevin',{hop:6,bak:A}]]]],S1);
+FB.hat(P2,UT,TT,OL,DL,104,S2,ST2,{it:1,bit:0});
+oy(P2,[[UT,4,c1,QD,[[26.67,98.6],[7.5,26.9,100],[ST2,27.2,104.7]],[[S2+.1,99,'tut',{bak:U}]]],[TT,3,c2,'MORGAN',[[24.4,109.4],[7.6,25.6,107.4],[ST2,26.9,106]],[[ST2-.25,99,'tut',{bak:A}]]],[TT,10,c1,,[[30,108.6],[7.6,29,107],[ST2,28.2,105.8]],[[ST2-.25,99,'tut',{bak:A-.3}]]],[UT,1,c1,,[[30,98.6],[ST2,30,102]]],[UT,7,c3,,[[40,103.2],[ST2,40,106]]],[TT,27,c1,,[[40.4,108],[ST2,40.2,108]]]],S2);
+FB.hat(P3,UT,TT,OL,DL,105,S3,TD,{bit:1});qb(P3,UT,4,c1,QD,105,S3,A3,TD,[36,112],28.6,1);
+oy(P3,[[UT,1,c1,WP,[[30.4,99.6],[11.2,34,102.6],[11.7,37,107],[TD,37.6,111.4],[TD+.4,37.8,112.6]],[[TD-.35,TD+.12,'kap',{bak:[28,99],gec:.12}],[TD+.4,99,'sevin',{hop:7,bak:A}]]],[TT,7,c1,,[[32,110],[11.6,34,109.6],[TD,35.6,113.2]],[[TD-.3,TD+.15,'uzan',{bak:A}],[TD+.3,99,'kafa',{bak:A}]]],
+ [UT,7,c3,,[[42,104.2],[TD,46,113.4]],[[TD+.15,99,'sevin',{hop:9,bak:A}]]],[TT,27,c1,,[[42.4,109],[TD,46.4,115]],[[TD+.3,99,'bel',{bak:A}]]],[UT,2,c2,,[[13,104.2],[TD,15,113]],[[TD+.15,99,'sevin',{hop:8,bak:A}]]],[TT,14,c1,,[[13.4,110],[TD,15.6,115]],[[TD+.3,99,'kafa',{bak:A}]]],[TT,3,c2,,[[24,111],[TD,27,112]],[[TD+.3,99,'bel',{bak:A}]]]],S3);
+const b1=FB.yay([27,98,3.7],[36.2,109.2,3.6],1),b3=FB.yay([28.8,98.6,3.7],[37.4,111,3.2],1.2);
+const M={gok:'#101218',sonRenk:'#17171c',sonYazi:'BIG 12',sonYaziRenk:'#f7f5ee',d1:'#17171c',d2:'#8e1020',dy:'#f7f5ee'};
+const kt=['#c8102e','#f7f5ee','#17171c'],O={S:[
+ {s:0,P:P1,los:T=>T<A1?104:0,top:T=>T<S1+.25?FB.snap(T,S1,104,26.67,98.4):T<A1?el(T,A1,QD):T<C1?FB.uc(T,A1,C1,b1):{p:[mix(36.2,38.4,cl((T-C1)/.5)),mix(109.2,107,cl((T-C1)/.5)),Math.max(.35,3.6-(T-C1)*6.5)],yn:T*8},K:[[0,32,83,9.4,28,105,1.4,43],[3.8,30,86.4,6.6,27.4,105,1.9,43],[A1-.1,27.8,86,6,27.4,105,2.2,47],[C1,34.8,94,6.2,36,110,3,44],[6.7,35,95.6,4.4,36.4,110,2.7,42]]},
+ {s:G2,P:P2,los:T=>T<ST2?104:0,top:T=>T<S2+.2?FB.snap(T,S2,104,26.67,98.6):{h:QD},K:[[G2,29.6,87,6.8,27,103,1.7,43],[ST2,28.8,90.4,7,27,105,1.5,42],[9.1,28.6,91,7,27,105,1.5,40]]},
+ {s:G3,P:P3,los:T=>T<A3?105:0,top:T=>T<S3+.25?FB.snap(T,S3,105,26.67,99.4):T<A3?el(T,A3,QD):T<TD?FB.uc(T,A3,TD,b3):{h:WP,k:T>TD+.4?'sag':'el'},K:[[G3,31,85,7.4,27.8,105,1.8,43],[S3,28,86.4,6.2,27.2,105,2,45],[A3-.1,29.2,86,5.8,29.2,106,2.3,48],[TD,35.6,97,4.5,36.8,112,3.1,44],[TD+.8,36.6,101,3.8,37.6,112.6,2.9,42],[14.7,36.8,101.6,3.7,37.6,112.6,2.9,41]]}],FIN,m:M,yaz:'PAPERCUT',kut:[[TD+.1,FIN,kt]],vur:[TD],
+ cosku:(r,T)=>/17171c/.test(r)&&!/c8102e/.test(r)?(T>C1&&T<G3?1:T>TD?.03:.5):T>TD?1:T>C1&&T<G3?.06:.5,uzgun:(p,T)=>p.t==TT?T>TD:(T>C1+.1&&T<G2||T>ST2&&T<G3),sok:T=>T>A1&&T<C1+.1||T>A3&&T<TD||T>S2&&T<ST2,
+ et:[[QD,.3,A1-.3],['A. BOYD',C1+.3,G2-.05],[QD,G2+.1,S2+.1],[QD,G3+.15,A3-.35],[WP,TD+.45,FIN]],say:[],gec:[[G2,'#17171c'],[G3,'#c8102e']],
+ tab:(T,fin)=>({saat:fin?'FINAL':BK.bas(T,[[A1,'0:14'],[C1,'0:13'],[G2,'0:11'],[ST2,'0:09'],[S3+.3,'0:08'],[11.4,'0:06'],[A3+.2,'0:04'],[TD,'0:03']],'0:16'),a:'TTU',b:'UTAH',sa:33,sb:T<TD+.25?28:34,ra:'#17171c',rb:'#c8102e',ek:'Q4',alt:BK.bas(T,[[3.9,'1ST & GOAL'],[C1,'BROKEN UP!'],[G2,'2ND & GOAL'],[ST2,'STOPPED AT THE 5'],[G3,'3RD & GOAL'],[TD,'TOUCHDOWN, UTAH!'],[FIN,'BIG 12 CHAMPIONS']],'BIG 12 TITLE GAME'),cev:BK.cev(T,[TD+.12])})};
+const sahne=(T,cap)=>FB.oynat(T,cap,O);

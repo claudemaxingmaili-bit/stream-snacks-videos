@@ -1,0 +1,23 @@
+// 76ers 126, Lakers 104. 25 Aralık 2026, crypto.com Arena. ESPN 4Ç: 5:48 Bronny girdi; 4:44 mola, LeBron geri girdi (114-91); 4:28 LeBron 15 fit kaçırdı, Vanderbilt ribaund; 3:32 LeBron çıktı.
+// AP: LeBron birkaç hücum için geri girdi, baba oğul kısa süre birbirini savundu, seyirci coştu. Kimin hangi anda savunduğu, yerleşim ve formalar temsili.
+const TOPLAM=20.2,G1=5.65,G2=8.3,G3=9.85,AT=11.45,TUT=12.1,FIN=13.95;
+const PH={forma:'#1d428a',no:'#f7f5ee',noKenar:'#e01234',pant:'#1d428a',seritPant:'#e01234',ayak:'#f7f5ee',kolsuz:1,etk:'#1d428a',etkYazi:'#fff',etkAlt:'#e01234'};
+const LA={forma:'#fdb927',no:'#4b2a86',noKenar:'#f7f5ee',pant:'#fdb927',seritPant:'#4b2a86',ayak:'#4b2a86',kolsuz:1,etk:'#fdb927',etkYazi:'#3a1f6e',etkAlt:'#4b2a86'};
+taraftar([['#4b2a86','#fdb927'],['#fdb927','#4b2a86'],['#4b2a86','#fff'],['#fdb927','#fff'],['#f7f5ee','#4b2a86'],['#4b2a86','#fdb927'],['#1d428a','#e01234'],['#fdb927','#4b2a86']]);
+const c1='#7a4a30',c2='#94603f',K={'LEBRON JAMES':[PH,23,c1,{sakal:'#17131a'}],SIMONS:[PH,5,c2],BROWN:[PH,7,c1],EDGECOMBE:[PH,77,c1],WALKER:[PH,33,c2],'BRONNY JAMES':[LA,9,c1],VANDERBILT:[LA,2,c1],SEXTON:[LA,10,c1],HARDY:[LA,7,c2],CARR:[LA,43,c2]};
+const A=-Math.PI/2,p=BK.oy(K,PH),l=BK.oy(K,LA),{hav,PO}=BK;
+const B0={s:0,P:[p('LEBRON JAMES',[[0,-1.6,33],[2.6,-1.6,33],[5.8,6.4,33.6]],[[0,2.5,'bel',{bak:A+.3}]],{yon:A}),p('SIMONS',[4.6,35.6],[[0,2.6,'sevin',{hop:6,bak:A}],[2.6,99,'dur',{bak:Math.PI}]]),p('BROWN',[8.6,37],[[0,2.4,'sevin',{hop:7,bak:A}]]),p('EDGECOMBE',[11.4,35],[[0,2.8,'sevin',{hop:8,bak:A}],[2.8,99,'dur',{bak:Math.PI}]]),p('WALKER',[-4.2,36],[[0,99,'dur',{bak:A}]]),l('SEXTON',[15.6,39],[[0,99,'bel',{bak:A}]]),l('HARDY',[18.6,36.6],[[0,99,'bel',{bak:A}]])],top:T=>({p:[15,41,.35]}),
+ K:[[0,11,20,4.6,7.4,36,2.8,47],[1.1,3,20.2,3.9,-1.8,33.6,2.8,46],[2.9,3,20.4,3.9,-1.4,33.4,2.8,45],[4.2,5.4,21.8,3.5,2.6,33.6,2.9,43],[5.8,8.6,22.4,3.4,6.4,33.8,3,41]]};
+const BR=l('BRONNY JAMES',[[5.5,12,27],[6.6,12.6,28],[8.2,12.2,27.4],[9,10.6,28.6],[9.9,13.8,29.4]],[[5.5,7.4,'sek',{bak:A+.25,gec:.05}]],{yon:A});
+const B1={s:G1,P:[BR,l('CARR',[3.4,37.6]),l('VANDERBILT',[20,39.4]),p('SIMONS',[5,39]),p('WALKER',[18.4,40.6]),l('SEXTON',[22.4,34]),p('EDGECOMBE',[20.6,35.4])],top:T=>BK.sek({...BR,yon:A},T),K:[[5.6,12.8,15.4,3.6,12.3,28,2.9,43],[8.4,12.4,17.6,3.2,12.2,28,3,40]]};
+const LD=p('LEBRON JAMES',[[8,14.3,29.6],[9,12.9,30.6],[9.9,15.8,31.4]],[[8,99,'savun',{bak:A}]],{yon:A});
+const B2={s:G2,P:[BR,LD,...B1.P.slice(1)],top:T=>BK.sek(BR,T),K:[[8.25,11.4,16.6,4,13,30,2.9,45],[9.9,12.4,17,3.7,13.6,31,2.9,45]]};
+const SX=4.6,SY=42.9,LJ=p('LEBRON JAMES',[[9.7,6.4,33.4],[10.6,5.2,37],[11.1,4.8,41.4],[AT-.1,SX,SY],[13,SX,SY],[14.2,5.6,40]],[[AT-.4,AT-.05,'gerdir',{bak:PO,gec:.1}],[AT-.1,TUT-.03,'sut',{bak:PO,gec:.08,zip:.7}],[TUT+.15,99,'kafa',{bak:A}]]);
+const B3={s:G3,P:[LJ,l('BRONNY JAMES',[[9.7,7,35.6],[10.6,6.4,39.4],[11.1,6.8,42.2],[AT,6.3,43.1],[13.2,7.6,40.4]],[[9.7,AT-.2,'savun',{bak:[5,38]}],[AT-.15,AT+.45,'kapat',{bak:[SX,SY],zip:.8}],[TUT+.15,99,'sevin',{hop:7,bak:A}]]),l('VANDERBILT',[[9.7,16,39],[TUT,14.8,41.4],[14,14.6,40.6]],[[TUT,TUT+.6,'uzan',{bak:PO,zip:.7}],[TUT+.7,99,'sevin',{hop:6,bak:A}]]),p('WALKER',[18.4,39.6],[[TUT+.1,99,'bel',{bak:A}]]),l('SEXTON',[19,33]),p('SIMONS',[17,31])],
+ top:T=>T<AT-.45?BK.sek(LJ,T):T<AT?{h:'LEBRON JAMES'}:T<TUT?{p:BK.uc(T,AT,TUT,hav([SX+.3,SY,5.3],[11.9,44.1,5.35],2)),d:-T*8,iz:1}:T<TUT+.45?{p:BK.uc(T,TUT,TUT+.45,hav([11.9,44.1,5.35],[14.7,41.2,4.4],.9)),d:T*8}:{h:'VANDERBILT'},
+ K:[[9.8,8.6,21,4.2,6.4,36,2.8,46],[11.1,9,24.6,3.9,6.8,41.6,3.1,46],[AT+.2,9.4,23.4,3.9,8.4,43,4,47],[TUT+.2,9.4,21.6,3.9,7.9,43,3.7,47],[14.1,8.4,23,3.6,6.4,41.4,3.1,45]]};
+const TEMA={gok:'#140c22',dis:'#4b2a86',boya:'#6a42ad',yazi:'LOS ANGELES',yaziRenk:'#fdb927',d1:'#4b2a86',d2:'#2e1858',dy:'#fdb927'};
+const kt=['#fdb927','#4b2a86','#e01234','#1d428a','#f7f5ee'],O={S:[B0,B1,B2,B3],FIN,K,tema:TEMA,kut:[[12.9,FIN,kt]],vur:[TUT],cosku:(r,T)=>T>G2?1:T>G1?.9:/1d428a/.test(r)?.9:T<4?.1:.5,uzgun:(p,T)=>p.t.forma==LA.forma&&T<G1,sok:T=>T>4&&T<7||T>AT-.2&&T<TUT+.1,
+ et:[['LEBRON JAMES',2.9,G1-.05],['BRONNY JAMES',G1+.25,G2-.05],['LEBRON JAMES',G2+.15,G3-.05],['BRONNY JAMES',G3+.15,AT-.3],['LEBRON JAMES',TUT+.3,FIN]],say:[[AT,TUT,15]],gec:[[G1,'#fdb927'],[G2,'#1d428a'],[G3,'#fdb927']],
+ tab:(T,fin)=>({saat:fin?'FINAL':BK.bas(T,[[G1,'4:43'],[G2,'4:41'],[G3,'4:33'],[10.8,'4:30'],[TUT,'4:28']],'4:44'),a:'PHI',b:'LAL',sa:fin?126:114,sb:fin?104:91,ra:'#1d428a',rb:'#4b2a86',ek:'Q4',alt:BK.bas(T,[[3,'LEBRON CHECKS IN'],[G1,'FATHER VS SON'],[TUT,'NO GOOD!'],[FIN,'PAPERCUT PLAYS']],'CHRISTMAS DAY'),cev:1})};
+const sahne=(T,cap)=>BK.oynat(T,cap,O);
