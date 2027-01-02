@@ -1,0 +1,32 @@
+// Super Bowl XLII: Giants 17, Patriots 14. 3 Şubat 2008, University of Phoenix Stadium. ESPN 4Ç: 1:15 3rd&5 NYG 44 pas tamam, 0:59 NE 24; 0:39 3rd&11'den sonra 1st&10 NE 13, Manning→Burress 13 yd TD 0:35. NFL.com/ESPN: Seymour, Green ve Thomas baskısı, 32 yd, Tyree topu Rodney Harrison üstünde kaskına bastırarak tuttu.
+// Patriots 18-0 idi. Diğer yerleşimler ve formalar temsili.
+const TOPLAM=20.1,S1=3.35,TU=4.35,KA=5.1,AT=6.45,G1=6.68,C1=8.4,DU=9.25,G2=10.13,S2=10.5,A2=11.1,TD=11.95,FIN=13.55;
+const NY={hu:1,kask:'#14388f',kaskSerit:'#a71930',maske:'#9aa0a8',forma:'#f7f5ee',no:'#14388f',noKenar:'#a71930',kolSerit:'#a71930',pant:'#9aa0a8',seritPant:'#a71930',corap:'#a71930',ayak:'#17171c',eldiven:'#14388f',etk:'#14388f',etkYazi:'#fff',etkAlt:'#a71930'};
+const NE={kask:'#c3c8cf',kaskSerit:'#c60c30',maske:'#c60c30',forma:'#0b2a55',no:'#f7f5ee',noKenar:'#c60c30',kolSerit:'#c60c30',pant:'#c3c8cf',seritPant:'#0b2a55',corap:'#0b2a55',ayak:'#17171c',eldiven:'#c60c30',etk:'#c60c30',etkYazi:'#fff',etkAlt:'#0b2a55'};
+taraftar([['#14388f','#fff'],['#0b2a55','#c60c30'],['#f7f5ee','#14388f'],['#c3c8cf','#0b2a55'],['#a71930','#14388f'],['#0b2a55','#c3c8cf'],['#14388f','#a71930'],['#c60c30','#fff']]);
+const U=Math.PI/2,A=-U,c1='#7a4a30',c2='#94603f',c3='#efc49c',EM='ELI MANNING',DT='DAVID TYREE',PB='PLAXICO BURRESS',P1=[],P2=[],P3=[],L=54,OL=[66,69,60,76,67];
+const e1=FB.ek(P1),e2=FB.ek(P2),e3=FB.ek(P3);
+FB.hat(P1,NY,NE,OL,[94,55],L,S1,AT,{bit:0});
+e1(NY,10,c3,{ad:EM,yon:U,dur:'hazir',yol:[[0,26.67,L-5.4],[S1,26.67,L-5.4],[4,26.4,L-8],[TU,26.3,L-8.2],[KA-.05,26,L-7.9],[5.6,28.4,L-10.6],[6.1,30,L-10.8],[AT,30.2,L-10.4],[6.8,30.4,L-10]],poz:[[S1+.05,TU,'tut',{bak:U}],[TU,KA-.05,'tut',{bak:.9}],[AT-.3,AT+.02,'kur',{bak:[25,86],gec:.1}],[AT-.02,99,'at',{bak:[25,86],gec:.08}]]});
+e1(NE,97,c1,{ad:'JARVIS GREEN',yon:A,dur:'cizgi',yol:[[0,24.2,L+1.1],[S1,24.2,L+1.1],[3.9,23.6,L-4],[TU,25,L-7.4],[KA,25.1,L-7.2],[5.6,24.6,L-8.4]],poz:[[TU-.2,KA+.05,'uzan',{bak:[26.3,46]}],[KA+.1,5.8,'dal',{bak:A}],[5.9,99,'kafa',{bak:A}]]});
+e1(NE,93,c1,{ad:'SEYMOUR',yon:A,dur:'cizgi',yol:[[0,29.4,L+1.1],[S1,29.4,L+1.1],[3.9,29.2,L-4],[TU,27.7,L-7.2],[KA,27.4,L-7.3],[5.6,26.4,L-8]],poz:[[TU-.15,KA+.15,'uzan',{bak:[26.3,46]}],[KA+.3,99,'bel',{bak:A}]]});
+e1(NE,50,c3,{yon:A,dur:'hazir',yol:[[0,34,L+2],[S1,34,L+2],[5,33.4,L-3],[AT,32.6,L-7]],poz:[[AT-.2,99,'uzan',{bak:[30,43]}]]});e1(NE,54,c3,{yon:A,dur:'hazir',yol:[[0,26,L+5],[S1,26,L+5],[AT,26,L+8]]});
+e1(NY,85,c1,{yon:U,dur:'hazir',yol:[[0,41,L-1],[S1,41,L-1],[AT,29,L+24]]});e1(NY,17,c1,{yon:U,dur:'hazir',yol:[[0,10,L-1],[S1,10,L-1],[AT,11,L+20]]});
+e2(NY,85,c1,{ad:DT,yon:U,dur:'dur',yol:[[6.5,28.4,78],[7.4,26,83.6],[8,25.2,85.4],[C1,25,86],[DU,25,86],[9.7,24.8,85.4]],poz:[[C1-.4,DU+.05,'uzan',{bak:A,gec:.12}],[DU+.05,99,'dal',{bak:A}]]});
+e2(NE,37,c2,{ad:'RODNEY HARRISON',yon:A,dur:'dur',yol:[[6.5,20.6,88],[7.6,24.4,87.6],[C1,26.3,87],[DU,26.4,86.8],[9.7,26.8,86]],poz:[[C1-.25,DU+.1,'uzan',{bak:[25,86],zip:.7}],[DU+.15,99,'kafa',{bak:A}]]});
+e2(NE,22,c1,{yon:A,dur:'dur',yol:[[6.5,35,84],[C1,31,88]],poz:[[C1+.5,99,'kafa',{bak:A}]]});e2(NE,31,c1,{yon:A,dur:'dur',yol:[[6.5,18,94],[C1,20.6,90.6]],poz:[[C1+.5,99,'bel',{bak:A}]]});e2(NY,12,c3,{yon:U,dur:'dur',yol:[[6.5,36,76],[C1,34.4,83]],poz:[[C1+.4,99,'sevin',{hop:8,bak:A}]]});
+FB.hat(P3,NY,NE,OL,[94,97,93],97,S2,TD,{bit:1});
+e3(NY,10,c3,{ad:EM,yon:U,dur:'hazir',yol:[[0,26.67,91.6],[S2,26.67,91.6],[A2,26.4,89.4],[TD,26.2,90]],poz:[[S2+.05,A2-.25,'tut',{bak:U}],[A2-.28,A2+.02,'kur',{bak:[12,112],gec:.1}],[A2-.02,A2+.4,'at',{bak:[12,112],gec:.08}],[TD+.15,99,'sevin',{hop:8}]]});
+e3(NY,17,c1,{ad:PB,yon:U,dur:'hazir',yol:[[0,12,96],[S2,12,96],[10.9,12.4,101.4],[11.15,11.6,103.6],[TD,9.6,113],[TD+.4,9.6,114]],poz:[[TD-.35,TD+.12,'kap',{bak:[26,90],gec:.12}],[TD+.4,99,'sevin',{hop:7,bak:A}]]});
+e3(NE,27,c1,{ad:'HOBBS',yon:A,dur:'hazir',yol:[[0,13,102],[S2,13,102],[10.95,14.4,102.8],[11.3,14.6,104],[TD,12.6,110]],poz:[[TD+.25,99,'kafa',{bak:A}]]});
+e3(NY,85,c1,{yon:U,dur:'hazir',yol:[[0,40,96],[S2,40,96],[TD,38,112]],poz:[[TD+.15,99,'sevin',{hop:9,bak:A}]]});e3(NE,22,c1,{yon:A,dur:'hazir',yol:[[0,40,102],[TD,38.6,114]],poz:[[TD+.2,99,'bel',{bak:A}]]});e3(NE,37,c2,{yon:A,dur:'hazir',yol:[[0,24,106],[TD,18,111]],poz:[[TD+.2,99,'kafa',{bak:A}]]});
+const b1=FB.yay([30.2,44,3.8],[30,54,8],0),b2=FB.yay([29.4,58,9],[25,85.7,5.4],4.2),b3=FB.yay([26.6,89.6,3.7],[9.8,112.6,3.3],3);
+const M={gok:'#10131f',sonRenk:'#0b2a55',sonYazi:'PATRIOTS',sonYaziRenk:'#f7f5ee',d1:'#a71930',d2:'#14388f',dy:'#f7f5ee'};
+const kt=['#14388f','#a71930','#f7f5ee'],O={S:[
+ {s:0,P:P1,los:()=>L,ilk:()=>59,top:T=>T<S1+.25?FB.snap(T,S1,L,26.67,L-5.6):T<AT?{h:EM,k:T>AT-.28?'sag':'el'}:FB.uc(T,AT,AT+.4,b1),K:[[0,31.4,33.6,9,27.6,55,1.6,43],[S1,28.6,35.4,6.4,27,54,1.9,43],[TU,27.4,33.6,4.6,26.4,47,2.3,42],[KA,27.6,32.4,4.4,26.8,46.4,2.3,41],[5.7,29.4,30,4.6,28.6,45,2.3,43],[6.9,30,29.4,5,29.6,46,2.8,44]]},
+ {s:G1,P:P2,los:()=>0,top:T=>T<C1?FB.uc(T,G1,C1,b2):(T<DU+.05?{p:[25.05,85.5,3.45],yn:.15,b:.72,on:.6}:{h:DT}),K:[[G1,30,60,7,27.4,82,4.4,46],[7.8,28,67.6,5.6,25.8,85,4,44],[C1,27.2,73,4.2,25.5,86,3.4,42],[DU,26.8,74.6,3.8,25.5,86,3,38],[10.2,26.8,75,3.8,25.4,86,2.2,40]]},
+ {s:G2,P:P3,los:T=>T<A2?97:0,top:T=>T<S2+.25?FB.snap(T,S2,97,26.67,91.4):T<A2?{h:EM,k:T>A2-.28?'sag':'el'}:T<TD?FB.uc(T,A2,TD,b3):{h:PB,k:T>TD+.4?'sag':'el'},K:[[G2,27.6,78.6,7.2,25.4,97,2,44],[A2-.1,25.6,79,6.4,22.4,98,2.4,47],[11.6,18,90,5.8,13.6,110,3.4,47],[TD,13.4,98,4.7,10.6,113,3.2,44],[13.6,11.4,102,3.9,9.8,113.6,3,42]]}],FIN,m:M,yaz:'PAPERCUT',kut:[[C1+.25,G2,kt],[TD+.1,FIN,kt]],vur:[TU,TD],
+ cosku:(r,T)=>/14388f|a71930/.test(r)?(T>C1+.1&&T<G2||T>TD?1:.5):T>C1+.1&&T<G2||T>TD?.04:.6,uzgun:(p,T)=>p.t==NE&&(T>C1+.4&&T<G2||T>TD+.1),sok:T=>T>TU-.1&&T<KA+.5||T>G1&&T<C1+.1||T>A2&&T<TD,
+ et:[[EM,.3,S1-.1],[DT,DU+.25,G2-.05],['RODNEY HARRISON',G1+.1,7.5],[PB,TD+.45,FIN]],say:[[C1-.1,C1+.45,32,'YDS',.5]],gec:[[G1,'#14388f'],[G2,'#a71930']],
+ tab:(T,fin)=>({saat:fin?'FINAL':BK.bas(T,[[S1+.5,'1:13'],[TU+.3,'1:11'],[5.6,'1:09'],[AT,'1:07'],[C1,'1:04'],[DU,'0:59'],[G2,'0:39'],[A2,'0:37'],[TD,'0:35']],'1:15'),a:'NYG',b:'NE',sa:T<TD+.25?10:T<FIN?16:17,sb:14,ra:'#14388f',rb:'#0b2a55',ek:'Q4',alt:BK.bas(T,[[S1,'3RD & 5'],[TU,'THEY GOT HIM!'],[KA,'NO, THEY DON\'T!'],[C1,'ON HIS HELMET!'],[G2,'13 YARDS TO GO'],[TD,'TOUCHDOWN, GIANTS!'],[FIN,'SUPER BOWL XLII']],'DOWN 4'),cev:BK.cev(T,[TD+.12])})};
+const sahne=(T,cap)=>FB.oynat(T,cap,O);

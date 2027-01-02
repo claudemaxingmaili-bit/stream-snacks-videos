@@ -23,7 +23,7 @@ Object.assign(FB,{
  snap:(T,s,y,x1,y1)=>T<s?{p:[26.67,y-.5,.35],b:.7}:{p:[mix(26.67,x1,cl((T-s)*4)),mix(y-.5,y1,cl((T-s)*4)),mix(.5,2,cl((T-s)*4))],b:.7},
  // o: {S:[{s,P,top,K,los(T),ilk}],FIN,m,yaz,cosku,uzgun,kut,et,tab,say:[[a,b,yarda,birim]],gec,sok,vur,zaman(T),ys,ust}
  oynat(T,cap,o){let i=0;while(o.S[i+1]&&T>=o.S[i+1].s)i++;const B=o.S[i],Z=B.z?B.z(T):T,fin=T>o.FIN,ku=!fin&&o.kut.find(([a,b])=>T>a&&T<b),v=(o.vur||[]).find(t=>T>t&&T<t+.4);
-  const R=FB.dunya({P:B.P,T:Z,k:kamYol(B.K,T),m:o.m,ys:o.ys??-8,yaz:o.yaz,cosku:r=>o.cosku(r,T),los:B.los?.(Z),ilk:B.ilk?.(Z),top:B.top,sakla:B.sakla,uzgun:p=>o.uzgun(p,T),sars:v?(1-(T-v)/.4)*.25*Math.sin(T*60):0}),et=FB.et(R,B.P,T);if(!fin)o.et.forEach(e=>et(...e));
+  const R=FB.dunya({P:B.P,T:Z,k:kamYol(B.K,T),m:B.m||o.m,ys:o.ys??-8,yaz:o.yaz,cosku:r=>o.cosku(r,T),los:B.los?.(Z),ilk:B.ilk?.(Z),top:B.top,sakla:B.sakla,uzgun:p=>o.uzgun(p,T),sars:v?(1-(T-v)/.4)*.25*Math.sin(T*60):0}),et=FB.et(R,B.P,T);if(!fin)o.et.forEach(e=>et(...e));
   if(ku)konfeti(T-ku[0],ku[2],1);BK.karart(T,o.FIN);if(!fin)tabelaSnip(T,{sok:o.sok(T),gul:!!ku});tabela(o.tab(T,fin));if(!fin&&!ku)eller();
   for(const[a,b,f,u,tut]of o.say)if(T>a+.1&&T<b+(tut??.4))sayac(Math.round(f*cl((T-a)/(b-a))),540,520,Math.min(pop((T-a-.1)/.25),cl((b+(tut??.4)-T)/.15)),u);o.ust?.(T);
   if(!fin)altyazi(cap);else bitis(T-o.FIN,cap);for(const[t,r]of o.gec)gecis((T-t+.2)/.42,r);gecis((T-o.FIN+.1)/.5,'#ffce1f')}});
